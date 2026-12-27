@@ -1,66 +1,94 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity hero visual" />
-</p>
+&#x20;\<div align="center">
 
-<p align="center"><b>Padyanava Maity</b> · Backend or systems engineer<br/><sub>Building in public on GitHub.</sub></p>
+\<img src="[https://www.gitskins.com/api/section/hero?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fv%3D4](https://www.gitskins.com/api/section/hero?username=padyanavamaity\&theme=neon\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fv%3D4)" width="100%" alt="Padyanava Maity GitHub profile banner"/>
 
-<p align="center"><a href="https://github.com/padyanavamaity">GitHub</a> · <a href="https://padyanavamaity.vercel.app/">Website</a></p>
+# `padyanava@github:~$ whoami`
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Hello%2C+World!;Padyanava+Maity;Backend+%26+Systems+Engineering;Building+in+Public](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00FF9C\&center=true\&vCenter=true\&width=600\&lines=Hello%2C+World!;Padyanava+Maity;Backend+%26+Systems+Engineering;Building+in+Public)." alt="Typing animation"/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity projects visual" />
-</p>
+**Backend / Systems Engineering · Building in Public**
 
-- [tokenomics](https://github.com/padyanavamaity/tokenomics) · ★ 0
-- [PhoneCam](https://github.com/padyanavamaity/PhoneCam) · ★ 0
-- [python](https://github.com/padyanavamaity/python) · ★ 0
-- [padyanavamaity](https://github.com/padyanavamaity/padyanavamaity) · ★ 0
+\
 
-</details>
 
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
+\</div>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity stack visual" />
-</p>
+---
 
-</details>
+### `01 // SYSTEM INFORMATION`
 
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
+```bash
+┌──(padyanava㉿github)-[~]
+└─$ neofetch
 
-<b>4</b> public repositories, <b>0</b> stars, <b>255</b> contributions in the last year, a longest streak of <b>13</b> days and <b>1</b> followers.
+USER       : Padyanava Maity
+USERNAME   : padyanavamaity
+ROLE       : Backend / Systems Engineering
+PLATFORM   : GitHub
+STATUS     : Building in public
+WEBSITE    : padyanavamaity.vercel.app
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity stats visual" />
-</p>
+┌─────────────────────────────────────┐
+│  EXPLORE  •  BUILD  •  EXPERIMENT   │
+└─────────────────────────────────────┘
+```
 
-</details>
+### `02 // LIVE GITHUB STATISTICS`
 
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stats?username=padyanavamaity&theme=neon](https://www.gitskins.com/api/section/stats?username=padyanavamaity\&theme=neon)" width="100%" alt="Live GitHub statistics"/>
+\</p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=padyanavamaity&theme=neon" alt="padyanavamaity contribution activity" />
-</p>
+\<div align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=padyanavamaity&show_icons=true&theme=transparent&hide_border=true&title_color=00FF9C&icon_color=00FF9C&text_color=CCCCCC](https://github-readme-stats.vercel.app/api?username=padyanavamaity\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00FF9C\&icon_color=00FF9C\&text_color=CCCCCC)"/>
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=padyanavamaity&layout=compact&theme=transparent&hide_border=true&title_color=00FF9C&text_color=CCCCCC](https://github-readme-stats.vercel.app/api/top-langs/?username=padyanavamaity\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00FF9C\&text_color=CCCCCC)"/>
+\</div>
 
-</details>
+### `03 // REPOSITORY EXPLORER`
 
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
+> Automatically retrieved from your public GitHub repositories.
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity social visual" />
-</p>
+\<!-- REPOSITORIES\:START -->
 
-</details>
+| Repository                                                         | Language   | Stars | Forks | Last pushed |
+| ------------------------------------------------------------------ | ---------- | ----: | ----: | ----------- |
+| [tokenomics](https://github.com/padyanavamaity/tokenomics)         | TypeScript |     0 |     0 | 2026-11-22  |
+| [PhoneCam](https://github.com/padyanavamaity/PhoneCam)             | C++        |     0 |     0 | 2026-09-29  |
+| [python](https://github.com/padyanavamaity/python)                 | Python     |     0 |     0 | 2026-12-10  |
+| [padyanavamaity](https://github.com/padyanavamaity/padyanavamaity) | —          |     0 |     0 | 2026-12-27  |
 
-<p align="center"><sub>Padyanava Maity · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+\<!-- REPOSITORIES\:END -->
+
+### `04 // TECHNOLOGY STACK`
+
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stack?username=padyanavamaity&theme=neon](https://www.gitskins.com/api/section/stack?username=padyanavamaity\&theme=neon)" width="100%" alt="GitHub technology stack"/>
+\</p>
+
+### `05 // CONTRIBUTION ACTIVITY`
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/padyanavamaity/padyanavamaity/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/padyanavamaity/padyanavamaity/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub contribution snake"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/heatmap?username=padyanavamaity&theme=neon](https://www.gitskins.com/api/section/heatmap?username=padyanavamaity\&theme=neon)" width="100%" alt="GitHub contribution heatmap"/>
+\</p>
+
+### `06 // CURRENT ACTIVITY`
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=padyanavamaity&theme=transparent&hide_border=true&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C](https://streak-stats.demolab.com?user=padyanavamaity\&theme=transparent\&hide_border=true\&ring=00FF9C\&fire=00FF9C\&currStreakLabel=00FF9C)" width="100%" alt="GitHub contribution streak"/> \</p>
+
+---
+
+\<div align="center">
+
+### `root@padyanava:~$ exit`
+
+**Thanks for visiting my terminal.**
+
+\<img src="[https://komarev.com/ghpvc/?username=padyanavamaity&style=for-the-badge&color=00FF9C&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=padyanavamaity\&style=for-the-badge\&color=00FF9C\&label=PROFILE+VIEWS)"/>
+
+\<sub>Designed with code. Powered by curiosity.\</sub>
+
+\</div>
