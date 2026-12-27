@@ -1,25 +1,66 @@
-# 💫 About Me:
-Hi 👋! I'm Padyanava Maity
-Im just a nerd exploring world
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity hero visual" />
+</p>
 
+<p align="center"><b>Padyanava Maity</b> · Backend or systems engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/1010518273433026652) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/padyanavamaity) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/padyanavamaity) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/padyanava-maity-36b754390) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Padyanava2110) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/padyanavamaity) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@padyanavagamerz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:padyanava21@gmail.com) 
+<p align="center"><a href="https://github.com/padyanavamaity">GitHub</a> · <a href="https://padyanavamaity.vercel.app/">Website</a></p>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=flat&logo=heroku&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=flat&logo=gimp&logoColor=FFFFFF) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=flat&logo=xbox&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=flat&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=flat&logo=epicgames&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=padyanavamaity&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=padyanavamaity&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=padyanavamaity&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=padyanavamaity&theme=onedark&no-frame=false&no-bg=false&margin-w=4)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity projects visual" />
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=padyanavamaity&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- [tokenomics](https://github.com/padyanavamaity/tokenomics) · ★ 0
+- [PhoneCam](https://github.com/padyanavamaity/PhoneCam) · ★ 0
+- [python](https://github.com/padyanavamaity/python) · ★ 0
+- [padyanavamaity](https://github.com/padyanavamaity/padyanavamaity) · ★ 0
 
----
-[![](https://komarev.com/ghpvc/?username=padyanavamaity&icon=0&color=0)](https://visitcount.itsvg.in)
+</details>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>4</b> public repositories, <b>0</b> stars, <b>255</b> contributions in the last year, a longest streak of <b>13</b> days and <b>1</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=padyanavamaity&theme=neon" alt="padyanavamaity contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=padyanavamaity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191892292%3Fu%3D8d42fa6ed3e764526590b9ac2aa4363e38d88f56%26v%3D4" alt="padyanavamaity social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Padyanava Maity · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
